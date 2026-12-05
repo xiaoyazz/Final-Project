@@ -6,10 +6,6 @@ INFO40975 Artificial Intelligence: Final Project (Project 8)
 
 This project predicts the hourly number of rented bikes (cnt) from the UCI Bike Sharing dataset (17,379 hourly records, 2011–2012), using calendar and weather attributes. I excluded the casual and registered columns because they add up to the target. Using PyCaret, I compared 18 regression algorithms with 10-fold cross-validation, tuned the best model (LightGBM), and built blending and stacking ensembles. Tree-based models clearly outperformed linear models (R² about 0.95 vs. 0.40). My final model, a stacking ensemble of LightGBM, Extra Trees and Random Forest, achieved an R² of 0.950 in cross-validation, 0.951 on the test set and 0.958 on unseen data, with a mean absolute error of about 24 bikes per hour. Hour of day, year and temperature were the most important predictors.
 
-## Video Presentation
-
-[Watch the video](VIDEO_LINK_HERE)
-
 ## Results
 
 | Model | CV R² | CV MAE | CV RMSE |
