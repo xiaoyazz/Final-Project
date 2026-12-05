@@ -1,0 +1,6 @@
+logs.log
+*.pkl
+.DS_Store
+.ipynb_checkpoints/
+~$*
+Final Project.docx
